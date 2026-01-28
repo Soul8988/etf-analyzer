@@ -1,0 +1,3 @@
+cd eft-analyzer
+python -m venv .venv
+.venv\Scripts\activate
